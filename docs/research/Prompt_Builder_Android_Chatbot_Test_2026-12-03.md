@@ -112,6 +112,14 @@ File verification: 42 bytes. SHA-256 `444c87c025e0d71f18614a46fc263744eb8c02591b
 
 ## DeepSeek signed-out launch on Android
 
-On December 3, 2026, the tester reported that [chat.deepseek.com](https://chat.deepseek.com/) opened to a sign-in page on Android. No search option was visible while signed out. This check stopped at the sign-in page. Signed-in search and file tools were not exercised.
+On December 3, 2026, the tester reported that [chat.deepseek.com](https://chat.deepseek.com/) opened to a sign-in page on Android. No search option was visible while signed out. The signed-out check stopped at the sign-in page. A follow-up lookup is recorded below.
 
 **Guided Path setup:** For the tested Android web route, tell users to expect a sign-in step before using DeepSeek. If they want to proceed without signing in, offer a chatbot with a verified guest route for the task. This observation covers the tested browser route.
+
+### Signed-in Canon lookup on Android
+
+The tester supplied a reply after the signed-in test prompt asking for Canon's official SELPHY CP1500 support page and whether Canon lists an Android app. The tester said the reply was very fast. No elapsed time was measured. The exact Search toggle state, account tier, and model were not separately recorded in the result.
+
+- **Core task passed.** The reply identified Canon PRINT for Android and supplied an official model-specific Canon Europe support link and Canon U.S.A.'s official app page. Canon's own Google Play listing explicitly names the SELPHY CP1500. [Canon Europe support](https://www.canon-europe.com/support/consumer/products/printers/selphy/cp-series/selphy-cp1500.html) · [Canon PRINT](https://www.usa.canon.com/mobile-apps/canon-print) · [Canon PRINT on Google Play](https://play.google.com/store/apps/details?gl=US&hl=en&id=jp.co.canon.bsd.ad.pixmaprint)
+- **Extra compatibility claim:** Canon U.S.A. lists Android 7.0 or later for Canon PRINT. Android 5.1 was not verified from the supplied links. Canon U.S.A. also lists SELPHY Photo Layout for Android on its model-specific support page, which the answer omitted. [Canon U.S.A. model support](https://www.usa.canon.com/support/p/selphy-cp1500)
+- **Guided Path implication:** DeepSeek returned useful primary sources for a short lookup after sign-in. Use this as evidence of the result on the tested route. Leave the exact Search setup and speed comparison unverified.
