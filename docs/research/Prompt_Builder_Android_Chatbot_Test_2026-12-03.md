@@ -116,10 +116,16 @@ On December 3, 2026, the tester reported that [chat.deepseek.com](https://chat.d
 
 **Guided Path setup:** For the tested Android web route, tell users to expect a sign-in step before using DeepSeek. If they want to proceed without signing in, offer a chatbot with a verified guest route for the task. This observation covers the tested browser route.
 
-### Signed-in Canon lookup on Android
+### Signed-in Canon lookup on Android · Globe selected
 
-The tester supplied a reply after the signed-in test prompt asking for Canon's official SELPHY CP1500 support page and whether Canon lists an Android app. The tester said the reply was very fast. No elapsed time was measured. The tester confirmed using ordinary chat without manually selecting Search. The account tier and model were not separately recorded.
+The tester supplied a reply after the signed-in test prompt asking for Canon's official SELPHY CP1500 support page and whether Canon lists an Android app. The tester said the reply was very fast. No elapsed time was measured. The tester later clarified that the wireframe globe was selected for this first reply. This corrects the earlier ordinary-chat label. The exact product name for the globe control, the account tier, and the model were not separately verified.
 
 - **Core task passed.** The reply identified Canon PRINT for Android and supplied an official model-specific Canon Europe support link and Canon U.S.A.'s official app page. Canon's own Google Play listing explicitly names the SELPHY CP1500. [Canon Europe support](https://www.canon-europe.com/support/consumer/products/printers/selphy/cp-series/selphy-cp1500.html) · [Canon PRINT](https://www.usa.canon.com/mobile-apps/canon-print) · [Canon PRINT on Google Play](https://play.google.com/store/apps/details?gl=US&hl=en&id=jp.co.canon.bsd.ad.pixmaprint)
 - **Extra compatibility claim:** Canon U.S.A. lists Android 7.0 or later for Canon PRINT. Android 5.1 was not verified from the supplied links. Canon U.S.A. also lists SELPHY Photo Layout for Android on its model-specific support page, which the answer omitted. [Canon U.S.A. model support](https://www.usa.canon.com/support/p/selphy-cp1500)
-- **Guided Path implication:** DeepSeek returned useful primary sources for a short lookup after sign-in. For this short lookup, ordinary chat was sufficient. The presence of correct links does not establish whether DeepSeek performed a live search. The dedicated Search mode and comparative speed remain untested.
+- **Source quality:** Both links in the globe-selected reply resolved to the intended Canon pages. The reply's extra Android 5.1 claim was not supported by those links.
+
+### DeepSeek-selected reply
+
+For the same lookup, the tester selected the control labeled **DeepSeek**. The answer correctly identified the [Canon U.S.A. model support page](https://www.usa.canon.com/support/p/selphy-cp1500) and the Android app **SELPHY Photo Layout**. It gave the Google Play package ID `jp.co.canon.bsd.selphy.layout`. That URL could not be verified. The working [Canon Inc. Google Play listing](https://play.google.com/store/apps/details?id=jp.co.canon.ic.photolayout) uses `jp.co.canon.ic.photolayout` and explicitly lists the CP1500.
+
+**Guided Path implication:** Both selections answered the core question and linked to the correct printer support page. The globe-selected reply supplied two valid official Canon links but added an unverified Android version. The DeepSeek-selected reply used the more relevant U.S. support page and named the right app, but its direct app-store URL did not match the verified listing. These observations support checking source links before recommending a mode. The control labels describe what the tester selected. They do not establish how the provider retrieved the sources.
