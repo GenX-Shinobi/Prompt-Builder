@@ -137,3 +137,11 @@ On December 3, 2026, the tester supplied the **Usage limits** screen text from t
 Google documents a five-hour refresh for the general compute allowance until the weekly limit is reached. The Android display is consistent with that description. The five-hour duration comes from Google's documentation. Individual feature limits, such as Deep Research allowances, were outside this check. [Google plan updates](https://support.google.com/gemini/answer/17004136) · [Gemini Apps limits](https://support.google.com/gemini/answer/16275805?gl=US&hl=en)
 
 **Guided Path setup:** Tell users to open **Usage limits** in Gemini and check both reset indicators. Describe general usage as a five-hour allowance with a weekly limit. Use the account's displayed reset times for the user's actual wait.
+
+## Meta AI PDF on Android
+
+On December 3, 2026, the tester tried a synthetic one-page printer-booth PDF through [meta.ai](https://www.meta.ai/) on Android web. The tester reported that the sign-in flow asked for a Facebook or Instagram account and required two separate two-factor verification confirmations. The tester found that setup burdensome and would not choose the service for this task. This describes the flow encountered in this session.
+
+**PDF task result: Pass.** Meta AI correctly returned the booth code `LARK-47` and calculated 252 prints from 7 packs at 36 prints per pack. Both outputs were independently checked against the supplied test PDF. This verifies one small text PDF in the tested session. Account tier, upload limits, and other file types were not independently checked.
+
+**Guided Path implication:** Keep Meta AI as an available PDF option for a user who is already signed in or prefers it. For a first-time mobile user, show the observed account requirement before launch and offer an alternative. A successful attachment does not erase the extra setup steps.
