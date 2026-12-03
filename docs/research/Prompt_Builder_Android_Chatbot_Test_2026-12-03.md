@@ -81,12 +81,12 @@ On December 3, 2026, Vibe required the tester to sign in to a free account. The 
 | Free account sign-in | Required in this test |
 | Python execution | Unavailable in the tested session, as reported by Vibe |
 | Calculation | Correct: 15 |
-| CSV content | Pasted by the tester. Parses into four data rows. The three item prices sum to 15. The total price field includes literal Markdown asterisks and cannot be parsed directly as an integer. |
-| Canvas download | The test record contains pasted CSV text. The download path remains unverified. |
+| Copied CSV text | Parses into four data rows. The total is wrapped in literal Markdown asterisks, so it cannot be parsed directly as an integer. |
+| Canvas CSV export | Pass on the tested free account. The tester supplied the exported file, which parses into four data rows. All prices and the total parse as integers, and the three item prices sum to 15. |
 
-**Guided Path implication:** Vibe Free completed the simple calculation in this test. Python execution remains a paid capability in provider documentation. For spreadsheet-ready output, explicitly request plain CSV with raw numeric cells and no Markdown formatting. Keep the canvas download guidance provisional.
+**Guided Path implication:** Vibe Free completed the simple calculation in this test. Python execution remains a paid capability in provider documentation. For this task, use the **Totals** canvas CSV export for a spreadsheet-ready file. Copying the CSV text carried over Markdown formatting. The test establishes that the export worked for this simple table on the tested account.
 
-### CSV supplied by the tester
+### Copied CSV text
 
 ```csv
 "item","price"
@@ -96,4 +96,16 @@ On December 3, 2026, Vibe required the tester to sign in to a free account. The 
 "**total**","**15**"
 ```
 
-The corrected final row would be `"total","15"`. This is a suggested correction, not output observed in the test.
+### Exported `totals.csv`
+
+The tester reported that this file came from export. Parsed fields differ from the copied text only in the total row, where the export removed the Markdown asterisks.
+
+```csv
+item,price
+mug,8
+notebook,5
+pen,2
+total,15
+```
+
+File verification: 42 bytes. SHA-256 `444c87c025e0d71f18614a46fc263744eb8c02591b8a3e843f65b25a9666608d`.
