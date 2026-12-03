@@ -109,3 +109,9 @@ total,15
 ```
 
 File verification: 42 bytes. SHA-256 `444c87c025e0d71f18614a46fc263744eb8c02591b8a3e843f65b25a9666608d`.
+
+## DeepSeek signed-out launch on Android
+
+On December 3, 2026, the tester reported that [chat.deepseek.com](https://chat.deepseek.com/) opened to a sign-in page on Android. No search option was visible while signed out. This check stopped at the sign-in page. Signed-in search and file tools were not exercised.
+
+**Guided Path setup:** For the tested Android web route, tell users to expect a sign-in step before using DeepSeek. If they want to proceed without signing in, offer a chatbot with a verified guest route for the task. This observation covers the tested browser route.
