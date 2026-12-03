@@ -81,6 +81,19 @@ On December 3, 2026, Vibe required the tester to sign in to a free account. The 
 | Free account sign-in | Required in this test |
 | Python execution | Unavailable in the tested session, as reported by Vibe |
 | Calculation | Correct: 15 |
-| Totals canvas and download | Claimed in the response. Visible canvas, CSV export control, and downloaded contents are pending tester verification. |
+| CSV content | Pasted by the tester. Parses into four data rows. The three item prices sum to 15. The total price field includes literal Markdown asterisks and cannot be parsed directly as an integer. |
+| Canvas download | The test record contains pasted CSV text. The download path remains unverified. |
 
-**Guided Path implication:** Vibe Free completed the simple calculation in this test. Python execution remains a paid capability in provider documentation. Keep CSV export guidance provisional until the tester can download the file and confirm that it contains the correct total.
+**Guided Path implication:** Vibe Free completed the simple calculation in this test. Python execution remains a paid capability in provider documentation. For spreadsheet-ready output, explicitly request plain CSV with raw numeric cells and no Markdown formatting. Keep the canvas download guidance provisional.
+
+### CSV supplied by the tester
+
+```csv
+"item","price"
+"mug","8"
+"notebook","5"
+"pen","2"
+"**total**","**15**"
+```
+
+The corrected final row would be `"total","15"`. This is a suggested correction, not output observed in the test.
