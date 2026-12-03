@@ -68,6 +68,19 @@ The owner submitted an image in response to the suggested Grok test, “Create a
 
 On December 3, a public web request to the catalog's `copilot.microsoft.com` address redirected to `copilot.com`. Microsoft currently points free users to `copilot.cloud.microsoft`. This verifies a public redirect only. Android launch and signed-in app behavior were not part of this check. Microsoft also documents the retirement of Deep Research in consumer Copilot starting August 18, 2026. Keep ordinary web search as a supported use case and remove the old Deep Research setup advice in a future catalog update. [Microsoft free Copilot guide](https://support.microsoft.com/en-us/microsoft-365-copilot/what-s-the-difference-between-microsoft-copilot-free-and-copilot-in-microsoft-365.) · [Deep Research retirement](https://support.microsoft.com/en-us/microsoft-copilot/deep-research-in-microsoft-copilot)
 
-## Next check · Mistral Vibe Free
+## Mistral Vibe Free · Calculation and CSV export
 
 Mistral lists limited CSV uploads on Free and documents Python Code Interpreter for paid plans. On a signed-in free account, ask Vibe to run Python on a synthetic three-row CSV and return a downloadable result. Record whether Vibe shows actual execution, returns only text or code, creates a file, or shows an upgrade prompt. A correct calculation by itself does not demonstrate Python execution. [Mistral pricing](https://mistral.ai/pricing/) · [Mistral release note](https://docs.mistral.ai/resources/release-notes/2026-09-22-a-simpler-vibe-experience)
+
+### Observed result
+
+On December 3, 2026, Vibe required the tester to sign in to a free account. The tester used the synthetic prices 8, 5, and 2. Vibe said Python was unavailable in the tested environment and returned the correct total of 15. It said it had created an editable **Totals** table canvas and directed the tester to the canvas controls to export CSV.
+
+| Check | Status |
+| --- | --- |
+| Free account sign-in | Required in this test |
+| Python execution | Unavailable in the tested session, as reported by Vibe |
+| Calculation | Correct: 15 |
+| Totals canvas and download | Claimed in the response. Visible canvas, CSV export control, and downloaded contents are pending tester verification. |
+
+**Guided Path implication:** Vibe Free completed the simple calculation in this test. Python execution remains a paid capability in provider documentation. Keep CSV export guidance provisional until the tester can download the file and confirm that it contains the correct total.
