@@ -129,3 +129,11 @@ The tester supplied a reply after the signed-in test prompt asking for Canon's o
 For the same lookup, the tester selected the control labeled **DeepSeek**. The answer correctly identified the [Canon U.S.A. model support page](https://www.usa.canon.com/support/p/selphy-cp1500) and the Android app **SELPHY Photo Layout**. It gave the Google Play package ID `jp.co.canon.bsd.selphy.layout`. That URL could not be verified. The working [Canon Inc. Google Play listing](https://play.google.com/store/apps/details?id=jp.co.canon.ic.photolayout) uses `jp.co.canon.ic.photolayout` and explicitly lists the CP1500.
 
 **Guided Path implication:** Both selections answered the core question and linked to the correct printer support page. The globe-selected reply supplied two valid official Canon links but added an unverified Android version. The DeepSeek-selected reply used the more relevant U.S. support page and named the right app, but its direct app-store URL did not match the verified listing. These observations support checking source links before recommending a mode. The control labels describe what the tester selected. They do not establish how the provider retrieved the sources.
+
+## Gemini usage limits on Android
+
+On December 3, 2026, the tester supplied the **Usage limits** screen text from their Gemini Free Android session. It showed two independent displays: **Current usage**, with a percentage and a reset time, and **Weekly limit**, with its own percentage and reset date/time. The screen says that advanced models and features can consume more usage. This check observed the display without waiting for a reset or reaching a cap.
+
+Google documents a five-hour refresh for the general compute allowance until the weekly limit is reached. The Android display is consistent with that description. The five-hour duration comes from Google's documentation. Individual feature limits, such as Deep Research allowances, were outside this check. [Google plan updates](https://support.google.com/gemini/answer/17004136) · [Gemini Apps limits](https://support.google.com/gemini/answer/16275805?gl=US&hl=en)
+
+**Guided Path setup:** Tell users to open **Usage limits** in Gemini and check both reset indicators. Describe general usage as a five-hour allowance with a weekly limit. Use the account's displayed reset times for the user's actual wait.
