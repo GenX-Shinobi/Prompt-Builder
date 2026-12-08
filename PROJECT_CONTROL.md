@@ -1,6 +1,6 @@
 # AI Prompt Builder Hub — Project Control
 
-> Governing principles, authority and operating boundaries. This file holds no dated status: the current project state is in [docs/CURRENT_STATUS.md](docs/CURRENT_STATUS.md) and the resume steps are in [docs/SESSION_HANDOFF.md](docs/SESSION_HANDOFF.md). Superseded checkpoints are recoverable through [docs/ARCHIVE_INDEX.md](docs/ARCHIVE_INDEX.md).
+> Governing principles, authority and operating boundaries. [Current status](docs/CURRENT_STATUS.md) is the dated public summary. For work in progress, verify live GitHub and check the owner-approved workspace when available. [Session handoffs](docs/SESSION_HANDOFF.md) are dated records. See the [archive index](docs/ARCHIVE_INDEX.md) for earlier checkpoints.
 
 - **Application:** AI Prompt Builder Hub
 - **Repository:** https://github.com/GenX-Shinobi/Prompt-Builder
@@ -28,15 +28,15 @@ Build a free-first, chatbot-independent prompt builder that helps nontechnical p
 |---|---|
 | `PROJECT_CONTROL.md` (this file) | Governing principles, roles, authority and operating boundaries |
 | [ROADMAP.md](ROADMAP.md) | Authorized progression, future proposals and release gates |
-| [docs/CURRENT_STATUS.md](docs/CURRENT_STATUS.md) | Authoritative current project state, with evidence labels |
-| [docs/SESSION_HANDOFF.md](docs/SESSION_HANDOFF.md) | Continuity: resume phrase, startup checks and the single next action |
+| [docs/CURRENT_STATUS.md](docs/CURRENT_STATUS.md) | Dated public summary of released and draft work, with evidence labels |
+| [docs/SESSION_HANDOFF.md](docs/SESSION_HANDOFF.md) | Dated handoff and startup checks to verify against live GitHub |
 | [docs/AI_WORK_RULES.md](docs/AI_WORK_RULES.md) | Working procedures and safeguards for AI contributors |
 | [docs/ARCHIVE_INDEX.md](docs/ARCHIVE_INDEX.md) | Historical references, evidence locations, preservation status and verification classifications |
 | [docs/IDEA_INBOX.md](docs/IDEA_INBOX.md) | Idea capture and triage; nothing there is a commitment |
 | [docs/REGRESSION_CHECKLIST.md](docs/REGRESSION_CHECKLIST.md) | Regression checks for changes and releases |
 | [docs/CHIMERA_RELATIONSHIP.md](docs/CHIMERA_RELATIONSHIP.md) | Boundary note for the separate CHIMERA initiative |
 
-Only the current-state documents above give instructions. Dated records in the archive are evidence, not instructions.
+Use the governing documents and current owner authorization for instructions. Treat dated status and handoff records as evidence of their checkpoints.
 
 ## Operating boundaries (apply to every session)
 
@@ -72,7 +72,7 @@ Only the current-state documents above give instructions. Dated records in the a
 Purpose: let a fresh ChatGPT or Claude session resume accurately from the repository alone, without reconstructing a long conversation.
 
 1. **The repository is authoritative.** Documentation and live Git state outrank anyone's recollection of the conversation. If they disagree, trust Git, then fix the document.
-2. **Checkpoint at task or phase boundaries**, not after every message. A checkpoint updates `docs/CURRENT_STATUS.md` and, if the task, decisions or next action changed, `docs/SESSION_HANDOFF.md`.
+2. **Checkpoint at task or phase boundaries.** Record current work and decisions in the owner-approved workspace. Update the public status summary when there is a public milestone or an owner-approved status update.
 3. **Each checkpoint records:** exact branch and commit references; working-tree and push status; the active task and its restrictions; decisions made and who made them; test evidence with its category (verified, Claude-reported, independently reproduced, owner-tested); unresolved issues; and exactly **one** next action.
 4. **Label every claim** as one of: verified fact, Claude-reported result, independent review, owner-verified, decision awaiting the owner, or future idea. Never promote a label without new evidence.
 5. **Prepare a short resume prompt** before a session becomes unwieldy, or before a long transfer, hand-off or multi-part paste. Keep it to the resume phrase in `docs/SESSION_HANDOFF.md` plus anything that changed since; it points at these documents rather than copying them.
